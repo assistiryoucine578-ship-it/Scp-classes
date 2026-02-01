@@ -1,0 +1,50 @@
+keter:
+Keter é designada a anomalias que são extremamente difíceis de conter de forma consistente ou confiável, exigindo procedimentos de contenção complexos, extensivos e frequentemente de alto custo. Ao contrário da crença popular, a classificação Keter não indica necessariamente que o objeto seja inerentemente perigoso ou destruidor, mas sim que a Fundação tem grande dificuldade em mantê-lo trancado, seja por falta de conhecimento sobre a anomalia ou pela ausência de tecnologia adequada para contê-la. Frequentemente, as anomalias Keter exibem comportamentos ativos que rompem a contenção com facilidade, tornando-as a classe principal mais desafiadora em termos de manuseio e segurança, situando-se acima de Euclid e Safe na hierarquia de dificuldade de contenção. 
+
+euclideo:
+Euclídeo designa anomalias que requerem procedimentos de contenção específicos e constantes, pois não são totalmente compreendidas ou possuem comportamentos inerentemente imprevisíveis. Diferente da classe Seguro, onde basta trancar o objeto para garantir a segurança, um item Euclídeo pode romper a contenção se não for monitorado, geralmente porque possui vontade própria, senciência ou propriedades que desafiam a lógica atual da Fundação. Seguindo as diretrizes da SCP Foundation, esta é a classificação mais comum, servindo como um "meio-termo" para objetos que não são fáceis de guardar, mas que também não apresentam a dificuldade extrema e os custos exorbitantes de contenção típicos de um Keter
+
+
+Classe safe:
+Seguro (ou Safe) é atribuída a anomalias que a Fundação SCP consegue conter de forma fácil, permanente e totalmente confiável. Isso geralmente ocorre porque o objeto é bem compreendido cientificamente ou possui propriedades que só são ativadas em resposta a uma ação externa deliberada e consciente. No entanto, é um erro comum associar esta classe a algo "inofensivo"; um objeto Seguro pode ser extremamente perigoso ou até letal se manuseado incorretamente, como uma arma nuclear ou um vírus letal guardado em um frasco, que permanecem estáveis desde que os protocolos de segurança sejam seguidos.
+
+
+thaumiel:
+
+As anomalias são, por definição, extremamente difíceis de serem classificadas como Thaumiel, pois essa não é uma classe para a qual um SCP "sobe" por mérito, mas sim uma designação utilitária raríssima concedida apenas quando o objeto se torna uma peça fundamental para a sobrevivência da humanidade ou para a contenção de ameaças nível Keter. Na estrutura da SCP Foundation, enquanto a maioria das classes foca em como esconder algo, a Thaumiel foca em como usar algo para proteger o mundo, o que exige um nível de controle e previsibilidade que a maioria das anomalias simplesmente não possui. Portanto, a transição para esta classe é quase inexistente, já que requer que a Fundação não apenas contenha o objeto, mas consiga transformar suas propriedades anômalas em uma ferramenta estratégica sob o comando do Conselho O5. classe Thaumiel designa anomalias extremamente secretas que a Fundação SCP utiliza especificamente como ferramentas para conter ou contra-atacar outros SCPs ou fenômenos anômalos. De acordo com o guia da Fundação SCP Lusófona, a própria existência desses objetos é um segredo guardado sob o mais alto nível de segurança, sendo suas funções conhecidas por pouquíssimas pessoas além do Conselho O5. No Teste da Caixa, se as outras classes são o que vai dentro da caixa, o objeto Thaumiel é considerado a própria "caixa". 
+
+Archon:
+A classe Arconte (ou Archon) é atribuída a anomalias que a Fundação SCP poderia conter, mas escolhe deliberadamente não fazê-lo. Essa decisão ocorre porque a contenção do objeto traria consequências catastróficas, seja causando danos irreparáveis à realidade, prejudicando gravemente a humanidade ou quebrando o Protocolo do Véu que mantém a normalidade do mundo. Diferente de um SCP Keter (difícil de conter) ou um Apollyon (impossível de conter), o Arconte está em liberdade por uma escolha estratégica: no Teste da Caixa Trancada, ele é algo que você poderia colocar em uma caixa, mas se o fizesse, algo muito pior aconteceria fora dela.  
+
+ticonderoga:
+A classe Ticonderoga é atribuída a anomalias que a Fundação SCP não consegue conter, mas que também não precisam ser contidas. Ao contrário de objetos Keter (difíceis de conter) ou Apollyon (impossíveis de conter e catastróficos), os itens Ticonderoga são considerados "incontíveis por natureza" devido à sua onipresença ou ao fato de estarem além do alcance tecnológico atual, porém seus efeitos não ameaçam o mundo nem rompem o Véu de sigilo de forma significativa. No Teste da Caixa Trancada, um objeto Ticonderoga é aquele que não cabe em uma caixa, mas isso não representa um grande problema para a humanidade. 
+
+Cernunnos:
+A classe Cernunnos designa anomalias que a Fundação conseguiria conter funcionalmente, mas opta por não fazê-lo devido a razões logísticas ou éticas proibitivas. Diferente da classe Arconte (onde a contenção destruiria a realidade) ou Ticonderoga (onde a contenção é impossível), um objeto Cernunnos poderia ser trancado, mas o custo para mantê-lo — seja financeiro, humano ou moral — é considerado alto demais para os benefícios que a contenção traria. No Teste da Caixa Trancada, o objeto Cernunnos é aquele que você consegue colocar na caixa, mas fazer isso exigiria gastar todo o orçamento da Fundação ou realizar atos tão cruéis que o Comitê de Ética não permitiria. 
+
+classe tiamat:
+
+A classe Tiamat é uma classificação esotérica aplicada a anomalias que representam uma ameaça imediata e catastrófica à humanidade, exigindo que a Fundação utilize força militar aberta ou operações de "último recurso" para combatê-las. Segundo os registros da SCP Foundation, o que define um item Tiamat é que sua contenção ou neutralização exige o abandono total do Protocolo do Véu (o sigilo da organização), resultando inevitavelmente em um cenário de "Máscara Quebrada", onde o mundo inteiro descobre a existência do anômalo. No Teste da Caixa Trancada, um objeto Tiamat é aquele que você não consegue colocar em uma caixa sem que o mundo inteiro veja você fazendo isso, geralmente envolvendo bombardeios convencionais ou armas nucleares protótipos. 
+
+
+classe neutralizede:
+
+A classe Neutralizado é aplicada a anomalias que não são mais anômalas, seja por terem sido destruídas intencionalmente pela Fundação, terem perdido suas propriedades de forma espontânea ou terem morrido, no caso de entidades biológicas. De acordo com o guia da SCP Foundation, um objeto neutralizado é movido para esta categoria apenas quando não há mais rastro de atividade anômala, embora seus arquivos sejam mantidos para fins históricos e caso a anomalia retorne inesperadamente. No Teste da Caixa, o objeto Neutralizado é aquele que costumava estar na caixa, mas agora não faz mais nada
+
+
+classe Descomissionado:
+
+Já a classe Descomissionado (ou Decommissioned) é uma designação administrativa para anomalias que a Fundação escolheu destruir propositalmente. Diferente de um item neutralizado por acidente ou "morte natural", um SCP descomissionado passou por um processo formal onde a Fundação decidiu que o risco de mantê-lo era maior que o benefício de estudá-lo, ou que a contenção era impossível e a destruição era a única saída. No sistema de classificação, o descomissionamento é frequentemente um ato de "limpeza de inventário" para objetos que drenam recursos excessivos ou que violam as normas éticas da organização
+
+
+Apollyon:
+
+A classe Apollyon é o nível máximo de ameaça na Fundação, aplicada a anomalias que são absolutamente impossíveis de conter e que, inevitavelmente, causarão um cenário de fim do mundo (Classe-K). Enquanto um Keter representa um desafio logístico extremo, o Apollyon representa uma certeza matemática de falha; a Fundação reconhece que não possui tecnologia, recursos ou conhecimento para impedir o evento catastrófico iminente. No Teste da Caixa Trancada, um Apollyon é a anomalia que já destruiu a caixa, está destruindo o mundo e não há protocolo que mude esse resultado.
+
+zeno:
+
+A classe Zeno é uma classificação esotérica aplicada a anomalias que apresentam uma dificuldade de contenção extremamente baixa, mas que possuem um perfil de atividade anômala muito alto. Na prática, isso significa que a Fundação consegue manter o objeto trancado sem qualquer esforço ou risco de fuga, mas a anomalia nunca para de "fazer algo" dentro de sua cela. No Teste da Caixa Trancada, um objeto Zeno é aquele que está perfeitamente preso na caixa e nunca vai sair, mas não para de chacoalhar, gritar ou emitir sinais lá de dentro
+
+marksur:
+
+A classe Maksur (termo de origem árabe que significa "quebrado" ou "fragmentado") designa anomalias que foram separadas em várias partes para que a contenção seja possível. De acordo com o banco de dados da SCP Foundation, o perigo dessa classe não reside no que as peças fazem individualmente, mas no que acontece se elas forem reunidas; juntas, elas formariam uma entidade de poder incomensurável ou iniciariam um cenário de fim do mundo. No Teste da Caixa Trancada, um objeto Maksur é aquele que foi desmontado e espalhado por várias caixas diferentes, sendo que o protocolo principal é garantir que essas caixas jamais se aproximem uma da outra.
